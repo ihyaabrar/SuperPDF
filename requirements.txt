@@ -1,0 +1,22 @@
+# SuperPDF - Desktop PDF Merger Application
+# Core Dependencies
+PyQt5>=5.15.0
+PyPDF2>=3.0.0
+pikepdf==8.5.2
+
+# File handling and system utilities
+pathlib2==2.3.7
+send2trash==1.8.2
+
+# Logging and configuration
+colorlog==6.7.0
+configparser==6.0.0
+
+# Build and packaging
+pyinstaller>=5.0.0
+auto-py-to-exe==2.40.0
+
+# Development and testing
+pytest==7.4.0
+pytest-qt==4.2.0
+reportlab==4.0.4
